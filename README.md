@@ -6,7 +6,8 @@
 - **Apify Store Profile (21 Actors)**: https://apify.com/thoughtful_jujube_nf1
 - **RapidAPI Hub Profile**: https://rapidapi.com/user/NguyenHuy-4D7dNhNGk
 - **Gumroad Store (Starter Kits & Datasets)**: https://gootventure.gumroad.com
-- **Custom MCP / Scraping Pipelines (48h Turnaround)**: https://alexgootvn4-0605.github.io/devintel-studio/
+- **Open-Source MCP Server (`devintel-mcp-lite`, CISA KEV)**: https://github.com/alexgootvn4-0605/devintel-mcp-lite
+- **Custom MCP / Scraping Pipelines (48h Turnaround)**: https://alexgootvn4-0605.github.io/devintel-studio/ · Contact: `alexgootvn4@gmail.com`
 
 ---
 
@@ -89,7 +90,8 @@ Storefront: **https://gootventure.gumroad.com**
 | **RelayDesk (Open Agentic Web 0.3)** | Dual-site browser-only agentic runtime with Neuro SAN `.network.json` graphs, Peer Consent Modals, Zero-Key/BYOK support & `oaw-check.mjs` | https://alexgootvn4-0605.github.io/relaydesk-agentic-web/ |
 | **RiftPulse** | League of Legends Fearless Bo3/Bo5 draft simulator, counter-pick scorer & GRID macro scouting dossier generator | https://alexgootvn4-0605.github.io/riftpulse-macro-scout/ |
 | **DispatchPulse** | Twilio ConversationRelay real-time Voice AI triage & dispatch simulator (WebSocket + SSE ops console) | https://alexgootvn4-0605.github.io/dispatchpulse-twilio-voice-ai/ |
-| **DevIntel Studio** | Custom proxy-free scraping pipelines, Cloudflare Workers APIs & MCP server engineering (48h delivery) | https://alexgootvn4-0605.github.io/devintel-studio/ |
+| **DevIntel MCP Lite** | Zero-dependency TypeScript MCP (`2025-03-26`) server for Cloudflare Workers & `stdio` exposing live `search_cisa_kev` CVE lookup | https://github.com/alexgootvn4-0605/devintel-mcp-lite |
+| **DevIntel Studio** | Custom proxy-free scraping pipelines, Cloudflare Workers APIs & MCP server engineering (48h delivery · `alexgootvn4@gmail.com`) | https://alexgootvn4-0605.github.io/devintel-studio/ |
 
 ---
 
